@@ -34,31 +34,41 @@
 
 ---
 
-## 📊 GitHub Statistics
+---
 
-<p align="center">
+## 📊 GitHub Stats
+
+## 📊 GitHub Stats
+
+<div align="center">
+
   <img
-    width="48%"
-    src="https://github-readme-stats.vercel.app/api?username=prakshr2006-jpg&show_icons=true&theme=tokyonight&hide_border=true"
+    src="https://streak-stats.demolab.com?user=Prakash-code-tech&theme=tokyonight&hide_border=false&border_radius=6"
+    alt="GitHub Streak"
+  />
+
+  <br><br>
+
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api?username=Prakash-code-tech&show_icons=true&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true"
     alt="GitHub Statistics"
   />
 
   <img
-    width="48%"
-    src="https://streak-stats.demolab.com?user=prakshr2006-jpg&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
+    height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prakash-code-tech&layout=compact&theme=tokyonight&hide_border=false&langs_count=6"
+    alt="Most Used Languages"
   />
-</p>
 
-
-
+</div>
 ---
 
 ## 🏆 GitHub Trophies
 
 <p align="center">
   <img
-    src="https://github-profile-trophy.vercel.app/?username=prakshr2006-jpg&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6"
+    src="https://github-profile-trophy.vercel.app/?username=Prakash-code-tech&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6"
     alt="GitHub Trophies"
   />
 </p>
