@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Prakash </h1>
+<h1 align="center">Hi 👋, I'm Prakash</h1>
 
 <h3 align="center">
   AI & ML Student | Python Developer | Technology Enthusiast
@@ -34,34 +34,31 @@
 
 ---
 
----
-
-## 📊 GitHub Stats
-
 ## 📊 GitHub Stats
 
 <div align="center">
 
   <img
     src="https://streak-stats.demolab.com?user=Prakash-code-tech&theme=tokyonight&hide_border=false&border_radius=6"
-    alt="GitHub Streak"
+    alt="Prakash GitHub Streak"
   />
 
   <br><br>
 
   <img
     height="180"
-    src="https://github-readme-stats.vercel.app/api?username=Prakash-code-tech&show_icons=true&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true"
-    alt="GitHub Statistics"
+    src="https://github-readme-stats.vercel.app/api?username=Prakash-code-tech&show_icons=true&theme=tokyonight&hide_border=false&border_radius=6&include_all_commits=true&count_private=true"
+    alt="Prakash GitHub Statistics"
   />
 
   <img
     height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prakash-code-tech&layout=compact&theme=tokyonight&hide_border=false&langs_count=6"
-    alt="Most Used Languages"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prakash-code-tech&layout=compact&theme=tokyonight&hide_border=false&border_radius=6&langs_count=6"
+    alt="Prakash Most Used Languages"
   />
 
 </div>
+
 ---
 
 ## 🏆 GitHub Trophies
@@ -69,7 +66,7 @@
 <p align="center">
   <img
     src="https://github-profile-trophy.vercel.app/?username=Prakash-code-tech&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6"
-    alt="GitHub Trophies"
+    alt="Prakash GitHub Trophies"
   />
 </p>
 
@@ -79,20 +76,22 @@
 
 <p align="center">
   <picture>
+
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/prakshr2006-jpg/prakshr2006-jpg/output/github-contribution-grid-snake-dark.svg"
+      srcset="https://raw.githubusercontent.com/Prakash-code-tech/Prakash-code-tech/output/github-contribution-grid-snake-dark.svg"
     />
 
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/prakshr2006-jpg/prakshr2006-jpg/output/github-contribution-grid-snake.svg"
+      srcset="https://raw.githubusercontent.com/Prakash-code-tech/Prakash-code-tech/output/github-contribution-grid-snake.svg"
     />
 
     <img
-      src="https://raw.githubusercontent.com/prakshr2006-jpg/prakshr2006-jpg/output/github-contribution-grid-snake.svg"
-      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/Prakash-code-tech/Prakash-code-tech/output/github-contribution-grid-snake.svg"
+      alt="Prakash GitHub Contribution Snake"
     />
+
   </picture>
 </p>
 
@@ -100,7 +99,7 @@
 
 ## 🚀 Featured Projects
 
-### 🤖 [AI Resume Analyzer](https://github.com/prakshr2006-jpg/AI-Resume-Analyzer)
+### 🤖 [AI Resume Analyzer](https://github.com/Prakash-code-tech/AI-Resume-Analyzer)
 
 AI-based application that analyses resumes and identifies skills.
 
@@ -108,7 +107,7 @@ AI-based application that analyses resumes and identifies skills.
 
 ---
 
-### ❤️ [AI Health Monitoring System](https://github.com/prakshr2006-jpg/AI-Health-Monitoring)
+### ❤️ [AI Health Monitoring System](https://github.com/Prakash-code-tech/AI-Health-Monitoring)
 
 AI and IoT-based system for monitoring patient health information.
 
@@ -116,7 +115,7 @@ AI and IoT-based system for monitoring patient health information.
 
 ---
 
-### 🚦 [AI Railway Gate Safety System](https://github.com/prakshr2006-jpg/AI-Railway-Gate-Safety)
+### 🚦 [AI Railway Gate Safety System](https://github.com/Prakash-code-tech/AI-Railway-Gate-Safety)
 
 AI-powered railway gate fault detection and safety alert system.
 
@@ -128,8 +127,8 @@ AI-powered railway gate fault detection and safety alert system.
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=prakshr2006-jpg&theme=tokyo-night&hide_border=true"
-    alt="GitHub Contribution Graph"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Prakash-code-tech&theme=tokyo-night&hide_border=true"
+    alt="Prakash GitHub Contribution Graph"
   />
 </p>
 
@@ -138,9 +137,10 @@ AI-powered railway gate fault detection and safety alert system.
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/prakshr2006-jpg">
+
+  <a href="https://github.com/Prakash-code-tech">
     <img
-      src="https://img.shields.io/badge/GitHub-prakshr2006--jpg-181717?style=for-the-badge&logo=github"
+      src="https://img.shields.io/badge/GitHub-Prakash--code--tech-181717?style=for-the-badge&logo=github"
       alt="GitHub"
     />
   </a>
@@ -158,13 +158,14 @@ AI-powered railway gate fault detection and safety alert system.
       alt="Email"
     />
   </a>
+
 </p>
 
 ---
 
 <p align="center">
   <img
-    src="https://komarev.com/ghpvc/?username=prakshr2006-jpg&label=Profile+Views&color=blueviolet&style=for-the-badge"
+    src="https://komarev.com/ghpvc/?username=Prakash-code-tech&label=Profile+Views&color=blueviolet&style=for-the-badge"
     alt="Profile Views"
   />
 </p>
